@@ -1,0 +1,46 @@
+name: Test and package Windows candidate
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  candidate:
+    if: github.repository == 'kitafrica/kit-remote' && github.event.repository.private && github.event_name == 'push' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/heads/release-ci/'))
+    runs-on: windows-2022
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.22.3'
+      - name: Test and package
+        shell: bash
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+        run: |
+          set -euo pipefail
+          cd desktop
+          npm ci
+          npm run test:win
+          node scripts/build.cjs --channel staging --platform win --output dist-private-ci
+      - name: Check Windows installer
+        shell: pwsh
+        run: |
+          $files = @(Get-ChildItem -LiteralPath 'desktop/dist-private-ci' -File -Filter '*.exe')
+          if ($files.Count -ne 1 -or $files[0].Length -lt 1MB) { throw 'Expected one packaged Windows installer' }
+          $stream = $files[0].OpenRead()
+          try {
+            if ($stream.ReadByte() -ne 77 -or $stream.ReadByte() -ne 90) { throw 'Invalid executable header' }
+          } finally { $stream.Dispose() }
+      - name: Retain installer in private caller
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: windows-candidate-${{ github.sha }}
+          path: desktop/dist-private-ci/*.exe
+          if-no-files-found: error
+          retention-days: 3
