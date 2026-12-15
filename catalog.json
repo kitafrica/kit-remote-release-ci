@@ -1,0 +1,314 @@
+{
+  "product": "Kit Remote",
+  "host": "remote.kit.africa",
+  "current": "1.3.0",
+  "releases": {
+    "1.3.0": {
+      "notes": "### Added\n\n* Start with Windows : the installed Windows app starts when you sign in to Windows and waits in the tray without opening its window, so the computer is ready to be helped or to help. You can turn it off with Start with Windows in This computer's More menu or in the tray menu. If you turn it off in Windows' own startup settings, Kit Remote leaves it off.\n\n* Reconnecting : when the connection of a session drops, the session is no longer closed. Its tab stays and says Reconnecting , and Kit Remote connects again by itself as soon as it can reach Kit Remote and the other computer is online, for as long as it takes. Try now and End session are on the card. A computer that approved you for one session only asks its person again.\n\n* On this network on Home: Kit Remote finds the other computers on your network that have Kit Remote open and lists them, without signing in and without a plan. Connect asks the person at that computer in the usual way (Allow, Decline or Block); the request is marked as a same-network request and names the computer and its address. No Kit server takes part, so it works with the internet down. Visible on this network is this computer's own switch: turned off, other computers no longer find it or ask it.\n\n* In Full screen the session bar shows when Full screen begins and comes back when the pointer rests at the middle of the top edge, with Home and Exit full screen .\n\n### Changed\n\n* Home is a solid button at the start of the title bar whenever a session is on screen, in the same place with one session or several.\n\n* The cards a request can end in (not approved, refused, unavailable and the like) have Back to Home next to their retry.\n\n* With many sessions open the tabs shorten, the strip scrolls with the selected tab in sight, and no tab runs under the window's buttons.\n\n* The Windows installer adds one Windows Firewall rule for Kit Remote: connections from the computer's own network only, never from the internet, so that computers on the same network can ask. It is removed when Kit Remote is uninstalled.\n\n### Known limitations\n\n* Same-network sessions show the screen of a Windows computer, with mouse and keyboard. A Linux computer can look at one but cannot be looked at this way yet. They show the main screen and have no files and no clipboard yet.\n\n* Both computers need this version with Kit Remote running, and must be on the same network. Some guest Wi-Fi networks keep their devices from reaching each other.\n\n* Start with Windows is for the Windows app; the Linux packages are unchanged.\n\nhttps://remote.kit.africa/changelog#desktop-app-1.3.0",
+      "assets": [
+        {
+          "name": "Kit-Remote-1.3.0-linux-x86_64.AppImage",
+          "url": "https://remote.kit.africa/downloads/1.3.0/Kit-Remote-1.3.0-linux-x86_64.AppImage",
+          "size": 127794479,
+          "sha256": "7dc9529bc9cbf7987ea6d663b0b70cd825614ad33558f8e30f52118015fceead"
+        },
+        {
+          "name": "Kit-Remote-1.3.0-windows-x64.zip",
+          "url": "https://remote.kit.africa/downloads/1.3.0/Kit-Remote-1.3.0-windows-x64.zip",
+          "size": 155620903,
+          "sha256": "2bad704a83cfd6b9080fdf732e861bfb2d056caa229273af0f8313bad26a4b3f"
+        },
+        {
+          "name": "Kit-Remote-Setup-1.3.0-x64.exe",
+          "url": "https://remote.kit.africa/downloads/1.3.0/Kit-Remote-Setup-1.3.0-x64.exe",
+          "size": 112497878,
+          "sha256": "3426a480c7514d6a573158747b68423b28863875348bf619225957e7b07e8d5f"
+        },
+        {
+          "name": "kit-remote_1.3.0_amd64.deb",
+          "url": "https://remote.kit.africa/downloads/1.3.0/kit-remote_1.3.0_amd64.deb",
+          "size": 101496340,
+          "sha256": "3bde4c0cf5d661e7954b418fc127550821be2a27119d86ede3fcb755abbe12a2"
+        },
+        {
+          "name": "release-manifest.json",
+          "url": "https://remote.kit.africa/downloads/1.3.0/release-manifest.json",
+          "size": 2787,
+          "sha256": "c849b98989425cd78f4c7d92a32b229b50eb0a5f44d042ee08c3684cf562de57"
+        },
+        {
+          "name": "release-manifest.json.sig",
+          "url": "https://remote.kit.africa/downloads/1.3.0/release-manifest.json.sig",
+          "size": 64,
+          "sha256": "225ef7711c9f6f8a91f9d2f611fa8dd95a240cf5e1aacc85468bf35eb153f093"
+        },
+        {
+          "name": "latest.yml",
+          "url": "https://remote.kit.africa/downloads/1.3.0/latest.yml",
+          "size": 479,
+          "sha256": "2fb274cd44e18e290c74997bf101f40a19a1f3264807cefeb651acfda8ac777f"
+        },
+        {
+          "name": "latest-linux.yml",
+          "url": "https://remote.kit.africa/downloads/1.3.0/latest-linux.yml",
+          "size": 670,
+          "sha256": "c91c94a5cf08ee3fa39447caf65bf3d9b1b70263f581308b29d4230794e5c563"
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://remote.kit.africa/downloads/1.3.0/SHA256SUMS",
+          "size": 1413,
+          "sha256": "a41e5ccb1d145ed2b419ea6fddd835618b66a231579fd8764d218f8216cffa1f"
+        }
+      ]
+    },
+    "1.2.6": {
+      "notes": "### Security\n\n* Updating from an earlier version: download and install 1.2.6 from Downloads . The update-signing key has changed, so apps older than 1.2.6 cannot verify this release through their automatic updater. Version 1.2.6 includes the new key for future updates.\n\n### Added\n\n* The session window on the computer being helped replaces the blue bar at the top of the screen: an ordinary window that opens in front when a session starts and shows who is connected, for how long, and every file sent or received. You can minimise it (its taskbar button and tray icon keep showing the session), end the session with End session or by closing it, take back that person's saved approvals with Revoke access , which also ends all their sessions, or take back every saved approval on that computer with Revoke everyone , which ends every session (both ask first). When the session ends the window shows a summary until you close it.\n\n* Files in the session bar opens the files of the computer you are helping as a second tab, without a second request at the other computer.\n\n* On Windows, a session window that stops responding is replaced within seconds by a new one in the same place, showing the same session (who is connected, for how long, the files, the clipboard switch), without asking the person again. If it cannot be replaced, the session ends and the notice says the session window stopped responding.\n\n### Changed\n\n* Help someone sends one request for the screen and the files together; the person at the other computer approves once and sees one window. The Screen | Files choice is gone.\n\n* The time left on a computer's tile shows the earlier of the two saved approvals.\n\n* The Clipboard shared switch of a screen session is in the session window (above its note) instead of the bar, and works as before.\n\n* An approval saved earlier for the screen alone does not cover the request for the screen and the files: that computer asks once more.\n\n### Known limitations\n\n* Windows Defender removed the unsigned staging host during a connection test. The signed production host and installer passed an offline Defender scan; behavior during a production connection is still being tested.\n\n* Extended Windows recovery and endurance testing continues for this release.\n\n* The tray icon needs a desktop with a notification area (on some Linux desktops it is absent; the window's taskbar button remains).\n\n* On Windows the session window is drawn by the Kit Remote host service; whether Windows gives it the focus when it opens depends on the system's focus rules, and its taskbar button flashes when it does not.\n\n* With a computer whose Kit Remote has not been updated yet, a session is screen only: the session bar reads Screen only and Files stays unavailable until that computer is updated.\n\nhttps://remote.kit.africa/changelog#desktop-app-1.2.6",
+      "assets": [
+        {
+          "name": "Kit-Remote-1.2.6-linux-x86_64.AppImage",
+          "url": "https://remote.kit.africa/downloads/1.2.6/Kit-Remote-1.2.6-linux-x86_64.AppImage",
+          "size": 127733000,
+          "sha256": "af86aaa0846ac9c1ec7c60c9854dbefb5d27dc265a618047c02315285b8a79f1"
+        },
+        {
+          "name": "Kit-Remote-1.2.6-windows-x64.zip",
+          "url": "https://remote.kit.africa/downloads/1.2.6/Kit-Remote-1.2.6-windows-x64.zip",
+          "size": 155561653,
+          "sha256": "f1cf144dbab7645207d2e39972a06de74ea85843fc84c6c9d4c33c112315dc61"
+        },
+        {
+          "name": "Kit-Remote-Setup-1.2.6-x64.exe",
+          "url": "https://remote.kit.africa/downloads/1.2.6/Kit-Remote-Setup-1.2.6-x64.exe",
+          "size": 113400650,
+          "sha256": "0d994c8925aa3a3e14e9483cdb381a240ba81cd4d1e6501c880a77459e421c0a"
+        },
+        {
+          "name": "kit-remote_1.2.6_amd64.deb",
+          "url": "https://remote.kit.africa/downloads/1.2.6/kit-remote_1.2.6_amd64.deb",
+          "size": 101514572,
+          "sha256": "f4340ef98c54a5eb88746600fa78ab4f21004f58a2abdd49dd74fa96283f5eba"
+        },
+        {
+          "name": "release-manifest.json",
+          "url": "https://remote.kit.africa/downloads/1.2.6/release-manifest.json",
+          "size": 2787,
+          "sha256": "b213c4148b2fbfa3322b407bbb0b72c1d19ca83e771f128c282a4abc5c5f0ac4"
+        },
+        {
+          "name": "release-manifest.json.sig",
+          "url": "https://remote.kit.africa/downloads/1.2.6/release-manifest.json.sig",
+          "size": 64,
+          "sha256": "1cc91f6627631f66360769abd7fb8f10e301dcd663879a3892692d6db4475945"
+        },
+        {
+          "name": "latest.yml",
+          "url": "https://remote.kit.africa/downloads/1.2.6/latest.yml",
+          "size": 479,
+          "sha256": "9cd75fb52314035917b5ac143a9f80177e402bbbcf74770e2d2ca1a56717a833"
+        },
+        {
+          "name": "latest-linux.yml",
+          "url": "https://remote.kit.africa/downloads/1.2.6/latest-linux.yml",
+          "size": 670,
+          "sha256": "8e965bbf088c29f83743c5ec6e5176923fb2177b9d8bc3667b30e36bad1988cc"
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://remote.kit.africa/downloads/1.2.6/SHA256SUMS",
+          "size": 1413,
+          "sha256": "7a274923279de05c3cbe79e00d2fc5e64252e9e9ae7638ec4aa6c94909ef6171"
+        }
+      ]
+    },
+    "1.2.4": {
+      "notes": "### Added\n\n* Click into a remote screen and your keys and shortcuts go to that computer, not to your own: Ctrl+W, Ctrl+T, Ctrl+Tab, Ctrl+R, F5 and F11 on Windows and Linux. On Windows also the Windows key and its shortcuts such as Win+R, Win+E and Win+D, Alt+Tab, Alt+F4, Ctrl+Esc and Ctrl+Shift+Esc, in a window and in full screen. On Linux, the system shortcuts your desktop does not keep for itself. The session bar then shows \"Keyboard:\", the computer's name and \"Ctrl+Alt to release\".\n\n* To use your own computer again, press Ctrl and Alt together and let go, or click outside the remote screen. Leaving full screen gives your keyboard back too.\n\n* \"Send shortcuts to the remote computer\", in the session bar and the View menu, is on unless you turn it off for a computer. Off, only ordinary typing goes to the remote computer.\n\n* View menu: Send Ctrl+Alt+Del, and Lock the remote computer, for Windows computers. On a Linux computer, Send Ctrl+Alt+Del does nothing, and Lock works only when its desktop has a screen lock.\n\n* Copy and paste between your computer and the computer you are helping, both ways, while a screen session is open.\n\n* Text: copy on your computer, then click into the remote screen, and paste there as usual. Copy on the remote computer (or have the person there copy something), then come back to any window on your computer and paste it. Formatting comes along where both computers support it. This works across tabs too: text copied in one session can be pasted in another. Up to 10 MB of text at a time.\n\n* Files and folders: copy them in your file manager (Ctrl+C or right-click Copy), click into the remote screen and press Ctrl+V in the remote file manager, or in any app there that takes a file paste. Copy files on the remote computer and paste them in your file manager in the same way. Folders keep their structure. The bar at the top of the session shows the progress, with Cancel. Copies of 1 GB or more ask first.\n\n* Files need Files access to that computer. With only Screen allowed, pasting files says so, with an Ask for files button that sends the usual Files request. Files that cannot be read are skipped and listed.\n\n* For the person at the computer: the approval request for their screen has one more line, saying that copied text is shared both ways and files only with Files access too. While someone is connected, the bar at the top of their screen shows Clipboard shared with a switch: turned off, nothing is copied either way until it is turned on again.\n\n* Open on the floating picture in picture panel's top bar brings the Kit Remote window back to the front, with the sidebar.\n\n* Make the picture in picture sidebar wider or narrower by dragging its left edge, or hold Ctrl and use the mouse wheel over it. Collapse it to a thin strip and open it again with one tap. Kit Remote remembers its width.\n\n### Changed\n\n* Picture in picture no longer covers Kit Remote. While you are in the app it is a sidebar on the right of the window, and the window's content makes room for it. When you switch to another app, or minimise Kit Remote, it floats on top of your other apps again, on the edge where you last left it (the right unless you moved it to the left), at the height and size you gave it. Coming back to Kit Remote puts it back in the sidebar.\n\n* Picture in picture now shows only the computers you have a session open with, in the order of your tabs, with their live pictures. Your other computers stay on Home. With no session open it says \"No computers connected\". A computer's organisation shows as a label on its picture.\n\n* Close (x) on the sidebar or on the floating panel hides picture in picture in both places until you turn it on again with the Picture in picture button, the tray menu or Ctrl+Shift+P.\n\n### Security\n\n* Nothing from either clipboard is stored by Kit Remote or written to its logs; it travels only over the session's own encrypted connection. Nothing is copied while your screen is locked, and copying stops when the session ends.\n\n* Files received for a paste wait in a private folder of the person receiving them. They are removed when they are pasted or when the session ends. If something interrupts that, they are removed at the next session on the remote computer, or the next time the app starts on this computer.\n\n### Known limitations\n\n* Ctrl+Alt+Del and Win+L always stay with your own computer: use the View menu instead. Print Screen stays with Windows.\n\n* On Linux, shortcuts your desktop keeps for itself stay there. On GNOME these are the Super key, Alt+Tab and Alt+F4.\n\n* A click on the part of the title bar you drag the window by (its empty part or the computer's name) does not give the keyboard back: press Ctrl and Alt together, or click another part of Kit Remote.\n\n* Copy and paste needs the update on both computers: this app on your computer, and on the other computer the current Kit Remote (on Linux, the app version 1.2.4 or later). If the other computer cannot share its clipboard yet, Kit Remote says so the first time you paste.\n\nhttps://remote.kit.africa/changelog#desktop-app-1.2.4",
+      "assets": [
+        {
+          "name": "Kit-Remote-1.2.4-linux-x86_64.AppImage",
+          "url": "https://remote.kit.africa/downloads/1.2.4/Kit-Remote-1.2.4-linux-x86_64.AppImage",
+          "size": 127720657,
+          "sha256": "601e0ad86f8732e702a19b606ab1718259b29703b39e8d27ed62960c30fc1970"
+        },
+        {
+          "name": "Kit-Remote-1.2.4-windows-x64.zip",
+          "url": "https://remote.kit.africa/downloads/1.2.4/Kit-Remote-1.2.4-windows-x64.zip",
+          "size": 155552552,
+          "sha256": "6a3d1959b7607ca9f8076eda6a83c206401658048810671e25e80fd5c47834e5"
+        },
+        {
+          "name": "Kit-Remote-Setup-1.2.4-x64.exe",
+          "url": "https://remote.kit.africa/downloads/1.2.4/Kit-Remote-Setup-1.2.4-x64.exe",
+          "size": 113393289,
+          "sha256": "8684a8b815ff768b222eff86e5427ffced26e6e7a99fa47c4291c590286fef05"
+        },
+        {
+          "name": "kit-remote_1.2.4_amd64.deb",
+          "url": "https://remote.kit.africa/downloads/1.2.4/kit-remote_1.2.4_amd64.deb",
+          "size": 101475364,
+          "sha256": "5fc29da054e0b4db465f1061ec321788aba9571596b2426bbc07eac40e74a6d6"
+        },
+        {
+          "name": "release-manifest.json",
+          "url": "https://remote.kit.africa/downloads/1.2.4/release-manifest.json",
+          "size": 2787,
+          "sha256": "668f1358ad825a467bfb8cb48fea2449e7289594048f00649ec500f170f784ce"
+        },
+        {
+          "name": "release-manifest.json.sig",
+          "url": "https://remote.kit.africa/downloads/1.2.4/release-manifest.json.sig",
+          "size": 64,
+          "sha256": "73cb5e71e5bb07ede69918ca228070523ae1c171a40aa6b55a29a2a717e483d5"
+        },
+        {
+          "name": "latest.yml",
+          "url": "https://remote.kit.africa/downloads/1.2.4/latest.yml",
+          "size": 479,
+          "sha256": "56dd19a847c518135e465864d3e1c58f38fbada3421b63c17f8b05b5952077f2"
+        },
+        {
+          "name": "latest-linux.yml",
+          "url": "https://remote.kit.africa/downloads/1.2.4/latest-linux.yml",
+          "size": 670,
+          "sha256": "ebdd17ba2765a5deb6c5363daa6611f0c857d96281b3080f0702d4048d2ad77f"
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://remote.kit.africa/downloads/1.2.4/SHA256SUMS",
+          "size": 1413,
+          "sha256": "d384b0cea6d1fd77da8970c3ba89f2c456aa5f2d38130fde9aee9148d8b01606"
+        }
+      ]
+    },
+    "1.2.3": {
+      "notes": "### Added\n\n* Organisations on Home: group your computers by the organisations you support. Each organisation is a section you can open and close; Kit Remote remembers which ones you closed on this computer. Computers that are in no organisation are listed last, under Other computers .\n\n* New organisation and Add computer next to the search box. When you add a computer you can give it a name and choose its organisation.\n\n* Move a computer from its menu ( Move to organisation... ), select several with Ctrl-click or Shift-click and choose Move to... , or drag computers onto an organisation's heading.\n\n* Rename or delete an organisation from the menu on its heading. Deleting an organisation never removes a computer: its computers move to Other computers.\n\n* Search: one box finds organisations by name and computers by name or Kit Remote ID, with or without spaces. Press Ctrl+F to search and Esc to clear it. Search also works with no internet connection, on the list Kit Remote already has.\n\n* A live dot on every computer: green when Kit Remote is running on that computer and connected now, red when it is offline (with when it was last seen). Each organisation's heading says how many of its computers are online. Kit Remote checks about every 30 seconds while Home or picture in picture is open.\n\n* Picture in picture shows the same organisations, each with a heading you can tap to open or close it, and the same live dots. The panel remembers which ones you closed, apart from Home.\n\n* The dot is grey until the person at that computer has approved you (or the computer is one of your own or your team's). Kit Remote never shows when someone else's computer is on.\n\n### Changed\n\n* What the account menu called Organisations are now Teams : Create a team , and each team says how many computers it has. A team's \"Verified organisation\" badge is unchanged.\n\n* The computers on Home now use the full width of the window, under This computer and Help someone.\n\n* Organisations are kept with your account (or your team's list of computers), so they show wherever you sign in. Everyone in a team sees the team's organisations; only the team's owners and admins change them.\n\nhttps://remote.kit.africa/changelog#desktop-app-1.2.3",
+      "assets": [
+        {
+          "name": "Kit-Remote-1.2.3-linux-x86_64.AppImage",
+          "url": "https://remote.kit.africa/downloads/1.2.3/Kit-Remote-1.2.3-linux-x86_64.AppImage",
+          "size": 127691924,
+          "sha256": "f23f0637b7136548c6bb06b088485adaf09e0407ba8c19864ff5a13a0989d679"
+        },
+        {
+          "name": "Kit-Remote-1.2.3-windows-x64.zip",
+          "url": "https://remote.kit.africa/downloads/1.2.3/Kit-Remote-1.2.3-windows-x64.zip",
+          "size": 155521867,
+          "sha256": "bde418c742fd5ba090a2c8d138b1f9aeb9b06e8e2534a5ea1ae2a5687485fb00"
+        },
+        {
+          "name": "Kit-Remote-Setup-1.2.3-x64.exe",
+          "url": "https://remote.kit.africa/downloads/1.2.3/Kit-Remote-Setup-1.2.3-x64.exe",
+          "size": 113369183,
+          "sha256": "d9af3c1dd9de27afd8506644e755b0602118f283f7f305ca50eec46093e9bdaa"
+        },
+        {
+          "name": "kit-remote_1.2.3_amd64.deb",
+          "url": "https://remote.kit.africa/downloads/1.2.3/kit-remote_1.2.3_amd64.deb",
+          "size": 101446216,
+          "sha256": "2fc047c4b069983a28c56477244812db259f02b21d5e23a375420ae89a251920"
+        },
+        {
+          "name": "release-manifest.json",
+          "url": "https://remote.kit.africa/downloads/1.2.3/release-manifest.json",
+          "size": 2787,
+          "sha256": "6d5e3ba3d07b482de04a9576e89cc2751a4994a0a0f0ffe3f7ff5eb03b17f519"
+        },
+        {
+          "name": "release-manifest.json.sig",
+          "url": "https://remote.kit.africa/downloads/1.2.3/release-manifest.json.sig",
+          "size": 64,
+          "sha256": "f47746ec9bf952554523c337de89def27df6fb18e259b321b76ce786eaba8585"
+        },
+        {
+          "name": "latest.yml",
+          "url": "https://remote.kit.africa/downloads/1.2.3/latest.yml",
+          "size": 479,
+          "sha256": "325d49256930b1cc3581956d15df173d0161d9ef53f0548aa746750902f29f3b"
+        },
+        {
+          "name": "latest-linux.yml",
+          "url": "https://remote.kit.africa/downloads/1.2.3/latest-linux.yml",
+          "size": 670,
+          "sha256": "6c47473d523c007ffad19dce2cfbef611c03d877e5c2404bc46549259b895a33"
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://remote.kit.africa/downloads/1.2.3/SHA256SUMS",
+          "size": 1413,
+          "sha256": "702285117d194d181179ab508b923c4a136df5daeb7021f7a42fa901ecd2064a"
+        }
+      ]
+    },
+    "1.2.2": {
+      "notes": "### Added\n\n* Picture in picture: your computers in a small panel that stays on top of your other apps, on the right or left edge of the screen. Open sessions come first, with a live picture of their screen, then your other computers as on Home. The panel has no background, only its top bar: the pictures float over your screen, each with its computer's name on it (on the few Linux desktops that cannot show see-through windows, the panel is white). On Windows, clicks and taps in the space between the pictures go to the app underneath. Turn it on with the new Picture in picture button at the top of the window, in the Kit Remote menu in the system tray, or with Ctrl+Shift+P while Kit Remote is in front. Inside a session those keys go to the computer you are helping, as all your other keys do.\n\n* Tap or click a computer in the panel to open it: an open session comes to the front in Kit Remote; any other computer connects as it does from Home, with the same request and approval at that computer.\n\n* Drag the panel by its top bar to move it; it docks to the nearer edge of the screen it is on. Drag its inner edge, or hold Ctrl and use the mouse wheel over it, to make the pictures larger or smaller. Collapse it to a thin tab and open it again with one tap. Kit Remote remembers where it was and how big.\n\n* The live pictures are only of sessions you already have open. They stay on this computer, in memory, and are never saved.\n\n### Changed\n\n* Linux: on desktops that use Wayland (the Ubuntu default), Kit Remote now starts in the desktop's X11 compatibility mode, so the panel can stay on top and dock to the edge of the screen. Where the desktop has no X11 compatibility, Picture in picture is not offered.\n\nhttps://remote.kit.africa/changelog#desktop-app-1.2.2",
+      "assets": [
+        {
+          "name": "Kit-Remote-1.2.2-linux-x86_64.AppImage",
+          "url": "https://remote.kit.africa/downloads/1.2.2/Kit-Remote-1.2.2-linux-x86_64.AppImage",
+          "size": 127667440,
+          "sha256": "cd93f0abc969b166452760d9a5ca96c6a89cb7980f5bcdfab287e82a949a2333"
+        },
+        {
+          "name": "Kit-Remote-1.2.2-windows-x64.zip",
+          "url": "https://remote.kit.africa/downloads/1.2.2/Kit-Remote-1.2.2-windows-x64.zip",
+          "size": 155500808,
+          "sha256": "e52f3b1695c5d2807e40ee4e177c2dce4fead2e7152b039cb056c8df6a1b9418"
+        },
+        {
+          "name": "Kit-Remote-Setup-1.2.2-x64.exe",
+          "url": "https://remote.kit.africa/downloads/1.2.2/Kit-Remote-Setup-1.2.2-x64.exe",
+          "size": 113352618,
+          "sha256": "fa2dc31afded4a72bd712fbf414f38fa433a1e74625677aa128ce8e0de13f940"
+        },
+        {
+          "name": "kit-remote_1.2.2_amd64.deb",
+          "url": "https://remote.kit.africa/downloads/1.2.2/kit-remote_1.2.2_amd64.deb",
+          "size": 101428084,
+          "sha256": "eb88ccae0307d370d4081f401a3fc3818b56f009a55368dbdaa53050237f9031"
+        },
+        {
+          "name": "release-manifest.json",
+          "url": "https://remote.kit.africa/downloads/1.2.2/release-manifest.json",
+          "size": 2787,
+          "sha256": "7646753fb19114f1ea38789a9978ec18f6e5cb7988ff6e6bd33c402dae779dba"
+        },
+        {
+          "name": "release-manifest.json.sig",
+          "url": "https://remote.kit.africa/downloads/1.2.2/release-manifest.json.sig",
+          "size": 64,
+          "sha256": "b094c702591c05d652ad38e7847eb6c74b3fc7e25e448a950c68898eebe8af67"
+        },
+        {
+          "name": "latest.yml",
+          "url": "https://remote.kit.africa/downloads/1.2.2/latest.yml",
+          "size": 479,
+          "sha256": "4efdfa60ee39f95967ff073b4f1e52a877cbdae70bd98229bc778cca53a9b761"
+        },
+        {
+          "name": "latest-linux.yml",
+          "url": "https://remote.kit.africa/downloads/1.2.2/latest-linux.yml",
+          "size": 670,
+          "sha256": "e889514aa8ad7b3d79ea2767ac2545b41d15846e7835946577c8e636c864a1f8"
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://remote.kit.africa/downloads/1.2.2/SHA256SUMS",
+          "size": 1413,
+          "sha256": "fbaa1e4c150d8a7cc6fc3cffaadb87363cfcea7166174b2dd520105a9b0f58bc"
+        }
+      ]
+    },
+    "1.2.1": {
+      "notes": "### Fixed\n\n* Session tabs respond to clicks and taps. In 1.2.0, clicking or tapping a session tab, or the x that closes it, could move the window instead of opening that session. Now a click or tap on a tab switches to that session at once, as in Chrome.\n\n* The x on a tab ends that session, also when it is not the session you are looking at. It is recorded as ended by you, as with End session .\n\n* In the account settings, clicking the words next to a setting (such as Screen previews or the organisation name) works again instead of moving the window.\n\n* You can still move the window by dragging an empty part of its title bar.\n\n### Added\n\n* As in Chrome: click a tab with the middle mouse button to end that session, press Ctrl+1 to Ctrl+8 to go to that session, and Ctrl+9 to go to the last one. Ctrl+Tab and Ctrl+Shift+Tab still go to the next and the previous session. While you are typing in a remote screen, Ctrl+1 to Ctrl+9 go to the other computer instead.\n\nhttps://remote.kit.africa/changelog#desktop-app-1.2.1",
+      "assets": []
+    },
+    "1.2.0": {
+      "notes": "### Added\n\n* Your computers as tiles: one tile for each computer you or your organisations have added, most recently used first. One click on a tile connects to that computer, for Screen or Files as chosen next to the ID field.\n\n* Give a computer a name from its tile's menu. A name in your own list is seen only by you, and a name in an organisation's list by everyone in that organisation. The person at that computer never sees it.\n\n* Add an organisation with its name only, and add computers to it by their nine-digit ID.\n\n* A tile shows how long that computer's approval of you still lasts, for example \"Their approval: 23 min left\". It shows nothing when the approval lasts until the person at the computer revokes it.\n\n* Screen previews: a tile can show a small, blurred picture of that computer's screen, taken 5 seconds after a screen session connects, so that you can recognise it. The picture is kept only on your own computer and is never uploaded. Turn previews off with Screen previews in the app's account settings. They are deleted when you sign out, when another account signs in to the app, when you turn them off, when you remove that computer from your list, and after 60 days. See the privacy notice .\n\n* End session in the title bar ends the session you are in.\n\n### Changed\n\n* A simpler app in Kit's new design, with three screens: Home, the session and your profile. Home shows this computer, with its ID, its status and who has access, next to the ID field and your computers for helping someone.\n\n* \"Screen\" instead of \"Desktop\" wherever you choose what to ask for.\n\n* The approval prompt on Linux has the new design, and for screen requests it says: \"They may keep a small, blurred picture of your screen on their own computer to recognise it.\"\n\n* The privacy notice now describes your computer list and the names in it, the records of how long a computer's approval of you lasts, and the screen previews the desktop app keeps on your own computer from version 1.2.\n\n### Removed\n\n* Nearby: the app no longer announces this computer's ID on the local network, and Windows no longer asks about the firewall when the app first starts.\n\n### Known limitations\n\n* Uninstalling Kit Remote on Windows does not delete the screen previews or the list of computers you recently connected to: they stay on the computer until you sign out or delete the app's data folder. Sign out before you uninstall.\n\nhttps://remote.kit.africa/changelog#desktop-app-1.2.0",
+      "assets": []
+    },
+    "1.1.0": {
+      "notes": "### Added\n\n* Installing Kit Remote sets this computer up to receive help: after the installer's one administrator prompt, the computer gets its nine-digit Kit Remote ID as soon as it is online. Receiving help needs no account.\n\n* Sign in through your browser with nothing to type: after you sign in, or choose Continue, the browser hands you back to the app on this computer. A sign-in link that someone else sends you cannot sign their app in to your account.\n\n* In the app you can stop receiving help on this computer (it stays off after updates) and reset this computer's ID, which turns the old ID off when the computer is online.\n\n* The approval prompt on Linux now says: \"Kit support always shows Verified organisation: Kit POS Uganda Limited. Never approve a request you did not ask for.\"\n\n### Changed\n\n* Your profile photo is optional. Your name and organisation come from your sign-up, and without a photo the approval prompt shows your initials.\n\n* Uninstalling Kit Remote keeps this computer's identity, so installing it again gives the computer the same ID. The privacy notice explains how to remove it.\n\n* The Windows installer always installs into Program Files, for all users of the computer.\n\n* On Linux, install the .deb package to receive help: it sets the computer up while it installs. The AppImage does not.\n\n* Windows: the first update from 1.0 sets this computer up to receive help once, with the update's administrator prompt, unless receiving help was removed from this computer before. On Linux, updating from 1.0 does not set the computer up.\n\n* Updated the privacy notice and the terms of use for computers without an account, the optional photo and signing in through the browser.\n\n### Known limitations\n\n* Kit Remote 1.0 keeps signing in with a code for 14 days after this release. Update to 1.1 before then.\n\n* A computer where Kit Remote 1.0 was installed outside Program Files is not set up to receive help by the update.\n\nhttps://remote.kit.africa/changelog#desktop-app-1.1.0",
+      "assets": []
+    }
+  }
+}
