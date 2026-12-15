@@ -308,7 +308,14 @@
     },
     "1.1.0": {
       "notes": "### Added\n\n* Installing Kit Remote sets this computer up to receive help: after the installer's one administrator prompt, the computer gets its nine-digit Kit Remote ID as soon as it is online. Receiving help needs no account.\n\n* Sign in through your browser with nothing to type: after you sign in, or choose Continue, the browser hands you back to the app on this computer. A sign-in link that someone else sends you cannot sign their app in to your account.\n\n* In the app you can stop receiving help on this computer (it stays off after updates) and reset this computer's ID, which turns the old ID off when the computer is online.\n\n* The approval prompt on Linux now says: \"Kit support always shows Verified organisation: Kit POS Uganda Limited. Never approve a request you did not ask for.\"\n\n### Changed\n\n* Your profile photo is optional. Your name and organisation come from your sign-up, and without a photo the approval prompt shows your initials.\n\n* Uninstalling Kit Remote keeps this computer's identity, so installing it again gives the computer the same ID. The privacy notice explains how to remove it.\n\n* The Windows installer always installs into Program Files, for all users of the computer.\n\n* On Linux, install the .deb package to receive help: it sets the computer up while it installs. The AppImage does not.\n\n* Windows: the first update from 1.0 sets this computer up to receive help once, with the update's administrator prompt, unless receiving help was removed from this computer before. On Linux, updating from 1.0 does not set the computer up.\n\n* Updated the privacy notice and the terms of use for computers without an account, the optional photo and signing in through the browser.\n\n### Known limitations\n\n* Kit Remote 1.0 keeps signing in with a code for 14 days after this release. Update to 1.1 before then.\n\n* A computer where Kit Remote 1.0 was installed outside Program Files is not set up to receive help by the update.\n\nhttps://remote.kit.africa/changelog#desktop-app-1.1.0",
-      "assets": []
+      "assets": [
+        {
+          "name": "Kit-Remote-Setup-1.1.0-x64.exe",
+          "url": "https://remote.kit.africa/downloads/1.1.0/Kit-Remote-Setup-1.1.0-x64.exe",
+          "size": 121766205,
+          "sha256": "04ef55ddd25e42e3cb18080a1970cf2129134362bb626cac5e176ca2d381667d"
+        }
+      ]
     }
   }
 }
