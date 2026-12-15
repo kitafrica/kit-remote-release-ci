@@ -316,6 +316,14 @@
           "sha256": "04ef55ddd25e42e3cb18080a1970cf2129134362bb626cac5e176ca2d381667d"
         }
       ]
+    },
+    "service-0.1.0": {
+      "notes": "### Added\n\n* Connection profile: save your full name, organisation name and profile photo in your account.\n\nhttps://remote.kit.africa/changelog#service-0.1.0",
+      "assets": []
+    },
+    "service-0.2.0": {
+      "notes": "### Added\n\n* Kit Remote accounts: create an account with your full name, organisation name, email address and password.\n\n* Email verification with a six-digit code that is valid for 30 minutes.\n\n* Password reset by email, and account settings to change your password or email address.\n\n* Signing out ends your Kit Remote sessions in every browser and app.\n\n### Removed\n\n* Sign in with Kit. Kit Remote now has its own accounts and does not need a Kit account.\n\nhttps://remote.kit.africa/changelog#service-0.2.0",
+      "assets": []
     }
   }
 }

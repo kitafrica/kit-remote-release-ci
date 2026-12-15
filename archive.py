@@ -17,18 +17,18 @@ def gh(*args, check=True):
 def publish():
     catalog = json.loads(Path("catalog.json").read_text())
     version = os.environ["VERSION"]
-    if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", version):
+    if not re.fullmatch(r"(?:service-)?[0-9]+\.[0-9]+\.[0-9]+", version):
         raise ValueError("Invalid version")
     release = catalog["releases"][version]
     assets = release["assets"]
-    tag = "v" + version
+    tag = "service-v" + version.removeprefix("service-") if version.startswith("service-") else "v" + version
     expected = {a["name"]: ("sha256:" + a["sha256"], a["size"]) for a in assets}
     if len(expected) != len(assets):
         raise ValueError("Duplicate asset")
     existing = gh("release", "view", tag, "--json", "databaseId,isDraft,body", check=False)
     if existing.returncode:
         gh("release", "create", tag, "--draft", "--target", os.environ["GITHUB_SHA"],
-           "--title", catalog["product"] + " " + version, "--notes", release["notes"])
+           "--title", catalog["product"] + " " + version.replace("service-", "Service "), "--notes", release["notes"])
     info = json.loads(gh("release", "view", tag, "--json", "databaseId,isDraft,body").stdout)
     api = "repos/" + os.environ["GITHUB_REPOSITORY"] + "/releases/" + str(info["databaseId"])
 
