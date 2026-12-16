@@ -59,6 +59,18 @@
           "url": "https://remote.kit.africa/downloads/1.3.0/SHA256SUMS",
           "size": 1413,
           "sha256": "a41e5ccb1d145ed2b419ea6fddd835618b66a231579fd8764d218f8216cffa1f"
+        },
+        {
+          "name": "host-bundles.json",
+          "url": "https://remote.kit.africa/downloads/1.3.0/host-bundles.json",
+          "size": 629,
+          "sha256": "2aae938fb7ca9bd645a1972714c2343e56edb4b087ce8dbc45720c1c5a0a11a2"
+        },
+        {
+          "name": "host-bundles.json.sig",
+          "url": "https://remote.kit.africa/downloads/1.3.0/host-bundles.json.sig",
+          "size": 64,
+          "sha256": "6d9f476063af495476f08e99a65d93efdec3aa91c17a57c333884eef900b4f2b"
         }
       ]
     },
@@ -118,6 +130,18 @@
           "url": "https://remote.kit.africa/downloads/1.2.6/SHA256SUMS",
           "size": 1413,
           "sha256": "7a274923279de05c3cbe79e00d2fc5e64252e9e9ae7638ec4aa6c94909ef6171"
+        },
+        {
+          "name": "host-bundles.json",
+          "url": "https://remote.kit.africa/downloads/1.2.6/host-bundles.json",
+          "size": 629,
+          "sha256": "01ec5606dec3afee260183a213961c40e4c478d1251a187767e075970716e661"
+        },
+        {
+          "name": "host-bundles.json.sig",
+          "url": "https://remote.kit.africa/downloads/1.2.6/host-bundles.json.sig",
+          "size": 64,
+          "sha256": "147610813a3af03d649a94d95505523f838fb8e5775233525791566da9e4e9d2"
         }
       ]
     },
@@ -177,6 +201,18 @@
           "url": "https://remote.kit.africa/downloads/1.2.4/SHA256SUMS",
           "size": 1413,
           "sha256": "d384b0cea6d1fd77da8970c3ba89f2c456aa5f2d38130fde9aee9148d8b01606"
+        },
+        {
+          "name": "host-bundles.json",
+          "url": "https://remote.kit.africa/downloads/1.2.4/host-bundles.json",
+          "size": 629,
+          "sha256": "7d1f0759d6f9e8b19b2d6f9b62d78759a2c7c137359dbd674ef965b6af17ec1c"
+        },
+        {
+          "name": "host-bundles.json.sig",
+          "url": "https://remote.kit.africa/downloads/1.2.4/host-bundles.json.sig",
+          "size": 64,
+          "sha256": "88edf5b0fad000d68c1a4deddb5cf0e8b7a97dd7cb42baf829ca733eb2aff34d"
         }
       ]
     },
@@ -236,6 +272,18 @@
           "url": "https://remote.kit.africa/downloads/1.2.3/SHA256SUMS",
           "size": 1413,
           "sha256": "702285117d194d181179ab508b923c4a136df5daeb7021f7a42fa901ecd2064a"
+        },
+        {
+          "name": "host-bundles.json",
+          "url": "https://remote.kit.africa/downloads/1.2.3/host-bundles.json",
+          "size": 629,
+          "sha256": "4f3e3c5517c24b8b020e5997952e138254709920b8fcb8e3918ce8a9ac40a126"
+        },
+        {
+          "name": "host-bundles.json.sig",
+          "url": "https://remote.kit.africa/downloads/1.2.3/host-bundles.json.sig",
+          "size": 64,
+          "sha256": "94f3467a9b973daf28db622acd7c338dd188fa7f69c3646b5891ae2880fa430c"
         }
       ]
     },
@@ -295,6 +343,18 @@
           "url": "https://remote.kit.africa/downloads/1.2.2/SHA256SUMS",
           "size": 1413,
           "sha256": "fbaa1e4c150d8a7cc6fc3cffaadb87363cfcea7166174b2dd520105a9b0f58bc"
+        },
+        {
+          "name": "host-bundles.json",
+          "url": "https://remote.kit.africa/downloads/1.2.2/host-bundles.json",
+          "size": 629,
+          "sha256": "131a772721f81ed08e23d59e0d815f858f1017d913200aec5f7f24ef7790a113"
+        },
+        {
+          "name": "host-bundles.json.sig",
+          "url": "https://remote.kit.africa/downloads/1.2.2/host-bundles.json.sig",
+          "size": 64,
+          "sha256": "bfb77e7214ca48e67f2a7eab63606c847d7f019990fc3a9fc61e90a6916a3051"
         }
       ]
     },
@@ -314,6 +374,12 @@
           "url": "https://remote.kit.africa/downloads/1.1.0/Kit-Remote-Setup-1.1.0-x64.exe",
           "size": 121766205,
           "sha256": "04ef55ddd25e42e3cb18080a1970cf2129134362bb626cac5e176ca2d381667d"
+        },
+        {
+          "name": "Kit-Remote-Setup-1.1.0-x64.exe.sha256",
+          "url": "https://remote.kit.africa/downloads/1.1.0/Kit-Remote-Setup-1.1.0-x64.exe.sha256",
+          "size": 97,
+          "sha256": "236bdc531ee4235d043ee8e3b6070b7456efee15e84bbf1c89a4354338025a25"
         }
       ]
     },
