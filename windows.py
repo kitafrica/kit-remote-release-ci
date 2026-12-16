@@ -23,7 +23,7 @@ def fetch_source(directory):
         if stream.geturl() != url:
             raise SystemExit("Unexpected archive redirect")
         shutil.copyfileobj(stream, destination)
-    subprocess.run(["tar.exe", "-xzf", archive, "-C", directory, "--strip-components", "1"],
+    subprocess.run(["tar", "-xzf", archive, "-C", directory, "--strip-components", "1"],
                    stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=True)
     archive.unlink()
 
@@ -42,8 +42,12 @@ def build(directory):
         if result.returncode:
             raise SystemExit(label + " failed")
 
-    run("Locked dependencies", "npm.cmd", "ci")
-    run("Windows tests", "npm.cmd", "run", "test:win")
+    if os.name == "nt":
+        run("Locked dependencies", "npm.cmd", "ci")
+        run("Windows tests", "npm.cmd", "run", "test:win")
+        return
+    run("Locked dependencies", "npm", "ci")
+    run("Icon check", "node", "scripts/build-sprite.cjs", "--check")
     run("Package", "node", "scripts/build.cjs", "--channel", "staging", "--platform", "win",
         "--output", "dist-private-ci")
     output = work / "dist-private-ci"
